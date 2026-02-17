@@ -1,0 +1,187 @@
+*,
+:after,
+:before,
+::backdrop {
+  box-sizing: border-box;
+  border: 0 solid;
+  margin: 0;
+  padding: 0;
+}
+main {
+  border-top: solid 2px #6f3bc4 !important;
+  background-color: #f8fafc;
+  padding-top: 20%;
+  min-height: 100vh;
+}
+
+.h-nav {
+  line-height: 0;
+}
+.h-nav p {
+  color: #6a7385d3;
+}
+.h-nav h4 {
+  font-size: 24px;
+  font-weight: 700;
+}
+.ic-nav {
+  background-color: #6931fa;
+}
+div img {
+  width: 100%;
+  border-radius: 10px;
+}
+.imge {
+  width: 50px;
+}
+
+.span-nav span {
+  font-size: 14px;
+  font-weight: 600;
+}
+.button-nav {
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #6931fa;
+  color: aliceblue;
+}
+.span-icon {
+  color: #6a7385d3;
+  padding: 7px;
+  margin-inline: 15px;
+  transition: color 0.5s, background-color 0.5s;
+}
+.span-icon:hover {
+  color: #364153;
+  cursor: pointer;
+  background-color: #f3f4f6;
+  border-radius: 3px;
+}
+
+.my-col {
+  border-radius: 20px;
+  border: solid 0.5px #6a7385d3;
+  background-color: aliceblue;
+}
+.my-col-icon1,
+.my-col-icon2,
+.my-col-icon3 {
+  padding: 10px;
+  margin-right: 10px;
+  border-radius: 5px;
+  color: white;
+}
+.my-col-icon1 {
+  background-color: #2577ff;
+}
+.my-col-icon2 {
+  background-color: #ffa100;
+}
+.my-col-icon3 {
+  background-color: #f91548;
+}
+.Total span {
+  line-height: 0;
+  color: #787282;
+}
+.Total p {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.groop {
+  padding-bottom: 100px;
+  border-radius: 20px;
+  box-shadow: 1px 1px #787282;
+  overflow: hidden;
+}
+
+.groop2 {
+  padding: 10px;
+  background-color: #fff8ed;
+  border-bottom: solid 0.1px #7872827a;
+}
+
+.my-cardd {
+  padding: 20px;
+}
+
+.imgcard {
+  width: 80px;
+  margin: 5px 8px 5px 5px;
+}
+.Phoneico {
+  padding: 5px;
+  margin: 5px;
+  color: #155dfc;
+  background-color: #dbeafe;
+  border-radius: 4px;
+}
+.emailico {
+  padding: 3px;
+  margin-right: 10px;
+  color: #7f22fe;
+  background-color: #ede9fe;
+  border-radius: 6px;
+}
+.adresico {
+  padding: 3px;
+  margin-right: 10px;
+  color: #009966;
+  background-color: #d0fae5;
+  border-radius: 6px;
+}
+.my-btn,
+.my-btnn,
+.my-bth,
+.my-bts {
+  color: #6a7282;
+}
+
+.my-ben {
+  color: #7f22fe;
+  background-color: #ede9fe;
+}
+.my-bph {
+  color: #009966;
+  background-color: #d0fae5;
+}
+
+.my-btn:hover {
+  color: #ec003f;
+  background-color: #fff1f2;
+}
+.my-btnn:hover {
+  color: #4f39f6;
+  background-color: #eef2ff;
+}
+.my-bth:hover {
+  color: #ec003f;
+  background-color: #fff1f2;
+}
+.my-bts:hover {
+  color: #ffb900;
+  background-color: #fff1f2;
+}
+.my-bph:hover {
+  color: #009966;
+  background-color: #7bc8a2;
+}
+.my-ben:hover {
+  color: #ffb900;
+  background-color: #fff1f2;
+}
+.mycheckbox {
+  color: #bb4d00;
+  background-color: #fef3c6;
+  display: inline;
+  padding: 5px;
+  border-radius: 5px;
+}
+.mycheck {
+  color: #ec003f;
+  background-color: #fff1f2;
+  display: inline;
+  padding: 5px;
+  border-radius: 5px;
+}

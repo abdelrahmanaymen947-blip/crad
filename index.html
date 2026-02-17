@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <title>ContactHub - Smart Contact Manager</title>
+  </head>
+
+  <!-- <body>
+    <header>
+      <nav class="navbar bg-body-tertiary fixed-top">
+        <div class="container ">
+          <div class="d-flex align-items-center">
+            <span class="book me-3 p-2 rounded-2 ic-nav text-light"
+              ><i class="fa-solid fa-address-book"></i>
+            </span>
+            <div class="h-nav">
+              <h4>Contact <span class="text-primary">Hub</span></h4>
+              <p>Smart Contact Manager</p>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center">
+            <div class="span-nav">
+              <button
+                class="navbar-toggler button-nav"
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNavbar"
+                aria-controls="offcanvasNavbar"
+                aria-label="Toggle navigation"
+              >
+                <span><i class="fa-solid fa-plus"></i> </span>
+                <span>Add Contact</span>
+              </button>
+            </div>
+
+            <span class="span-icon d-none d-md-block"
+              ><i class="fa-solid fa-bell"></i>
+            </span>
+            <span class="span-icon d-none d-md-block"
+              ><i class="fa-solid fa-gear"></i>
+            </span>
+            <div class="imge">
+              <img src="imge/avatar-4.jpg" alt="avatar" />
+            </div>
+          </div>
+
+          <div
+            class="offcanvas offcanvas-end"
+            tabindex="-1"
+            id="offcanvasNavbar"
+            aria-labelledby="offcanvasNavbarLabel"
+          >
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                Add New Contact
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div>
+
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <div>
+                    <label for="formFileLg" class="form-label p-4"></label>
+                    <input
+                      class="form-control form-control-lg"
+                      id="formFileLg"
+                      type="file"
+                    />
+                  </div>
+                </li>
+
+                <li class="nav-item">
+                  <div class="mb-3">
+                    <label for="Name" class="form-label w-100"
+                      >Full Name *</label
+                    >
+                    <input
+                      type="text"
+                      class="form-control w-100"
+                      id="Name"
+                      placeholder=" Name "
+                    />
+                  </div>
+                </li>
+
+                <li class="nav-item">
+                  <div class="mb-3">
+                    <label for="PhoneNumber" class="PhoneNumber w-100"
+                      >Phone Number *</label
+                    >
+                    <input
+                      type="tel"
+                      class="form-control w-100"
+                      id="PhoneNumber"
+                      placeholder=" Phone Number"
+                    />
+                  </div>
+                </li>
+
+                <li class="nav-item">
+                  <div class="mb-3 py-2">
+                    <label
+                      for="inputEmail3"
+                      class="col-sm-2 col-form-label w-100"
+                      >Email Address</label
+                    >
+                    <div class="col-sm-10">
+                      <input
+                        type="email"
+                        class="form-control w"
+                        id="inputEmail3"
+                      />
+                    </div>
+                  </div>
+                </li>
+
+                <li class="nav-item">
+                  <div class="col-12 py-2">
+                    <label for="inputAddress" class="form-label w-100"
+                      >Address</label
+                    >
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="inputAddress"
+                      placeholder="1234 Main St"
+                    />
+                  </div>
+                </li>
+
+                <li class="nav-item">
+                  <div class="form-floating py-2">
+                    <select
+                      class="form-select"
+                      id="floatingSelect"
+                      aria-label="Floating label select example"
+                    >
+                      <option selected>Select a group</option>
+                      <option value="Family">Family</option>
+                      <option value="Friends">Friends</option>
+                      <option value="Wor">Wor</option>
+                      <option value="School">School</option>
+                      <option value="Other">Other</option>
+                    </select>
+                    <label for="floatingSelect">Group</label>
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <div class="form-floating py-2">
+                    <textarea
+                      class="form-control"
+                      placeholder="Leave a comment here"
+                      id="floatingTextarea2"
+                      style="height: 100px"
+                    ></textarea>
+                    <label for="floatingTextarea2">Comments</label>
+                  </div>
+                </li>
+                <li class="nav-item row py-2">
+                  <div class="col-4">
+                    <div class="form-check">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="gridCheck"
+                      />
+                      <label class="form-check-label d-flex" for="gridCheck">
+                        <span>
+                          <i
+                            class="fa-solid fa-star"
+                            style="color: #ffd43b"
+                          ></i>
+                        </span>
+                        <span> Favorite</span>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <div class="form-check">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="gridCheck"
+                      />
+                      <label class="form-check-label d-flex" for="gridCheck">
+                        <span
+                          ><i
+                            class="fa-solid fa-heart-pulse"
+                            style="color: #dd0813"
+                          ></i
+                        ></span>
+                        Emergency
+                      </label>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="nav-item py-2">
+                  <button
+                    type="button"
+                    onclick="addprodect()"
+                    class="btn btn-light w-100 mb-3 text-light bg-dark"
+                    id="add"
+                  >
+                    <span class=""><i class="fa-solid fa-check"></i></span>
+                    Save Contact
+                  </button>
+                  <button
+                    type="button"
+                    onclick=" UpDatprodect()"
+                    class="btn btn-light w-100 mb-3 text-light bg-info d-none"
+                    id="updat"
+                  >
+                    Up Date
+                  </button>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="py-5 main">
+      <section class="py-5">
+        <div class="container">
+          <div class="row gap-2 text-center">
+            <div class="col my-col">
+              <div class="p-3 d-flex align-items-center">
+                <span class="my-col-icon1"
+                  ><i class="fa-solid fa-users"></i>
+                </span>
+                <div class="Total">
+                  <span>Total</span>
+                  <p id="index-T"></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col my-col">
+              <div class="p-3 d-flex align-items-center">
+                <span class="my-col-icon2"
+                  ><i class="fa-solid fa-star"></i>
+                </span>
+                <div class="Total">
+                  <span>Favorites</span>
+                  <p id="index-F">0</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col my-col">
+              <div class="p-3 d-flex align-items-center">
+                <span class="my-col-icon3"
+                  ><i class="fa-solid fa-heart-pulse"></i>
+                </span>
+                <div class="Total">
+                  <span>Emergency</span>
+                  <p id="index-E">0</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <div class="row justify-content-between">
+            <div class="col-8">
+              <div class="p-3">
+                <h3>All Contacts</h3>
+                <p>Manage and organize your 2 contacts</p>
+              </div>
+              <form class="d-flex" role="search">
+                <input
+                  oninput="search()"
+                  id="searchprodect"
+                  class="form-control me-2"
+                  type="search"
+                  placeholder="Search by name"
+                  aria-label="Search"
+                />
+              </form>
+            </div>
+            <div class="col-3 py-4">
+              <div class="groop">
+                <div class="d-flex py-2 groop2 g align-items-start">
+                  <span class="my-col-icon2"
+                    ><i class="fa-solid fa-star"></i>
+                  </span>
+                  <div class="">
+                    <span>Favorites</span>
+                    <p id="index-F">Quick access to starred contacts</p>
+                  </div>
+                </div>
+                <div id="FavoritesID"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row justify-content-between">
+            <div class="col-8">
+              <div id="datacard" class="row"></div>
+            </div>
+            <div class="col-3 py-4">
+              <div class="groop">
+                <div class="py-2 d-flex groop2 align-items-start">
+                  <span class="my-col-icon3"
+                    ><i class="fa-solid fa-heart-pulse"></i>
+                  </span>
+                  <div class="">
+                    <span>Emergency</span>
+                    <p id="index-F">Quick access to starred contacts</p>
+                  </div>
+                </div>
+                <div id="EmergencyID"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer></footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body> -->
+
+  <body>
+    <header></header>
+    <main>
+      <div class="col-6">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="First name"
+          aria-label="First name"
+        />
+      </div>
+      <div class="col-6">
+        <input
+          type="email"
+          class="form-control"
+          id="inputEmail4"
+          placeholder="name@123.com"
+        />
+      </div>
+      <div class="col-6">
+        <input
+          type="password"
+          class="form-control"
+          id="inputPassword4"
+          placeholder="password"
+        />
+      </div>
+      <div class="col-6">
+        <input
+          type="text"
+          class="form-control"
+          id="inputAddress"
+          placeholder="1234 Main St"
+        />
+      </div>
+    </main>
+    <footer></footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
